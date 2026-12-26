@@ -1,3 +1,7 @@
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/flying-shepi/makefun-openworld/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/flying-shepi/makefun-openworld/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 # AURELIA: Tides of Dawn
 
 A hand-built, storybook open-world fable that runs entirely offline in a desktop browser. The beacon on Dawnspire has dimmed and the dawn is late; take up a lantern, cross the meadows, market squares and shores of a 3600 × 2600 isle, wake twelve sleeping sunstones, carry five of them to Keeper Tavian, and light the coast again.
