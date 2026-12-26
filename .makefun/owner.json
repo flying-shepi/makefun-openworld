@@ -1,1 +1,5 @@
-{"wallet": "4RkqDaP8jMjpSPQrr3Y8ssZojAFoEh5MV4Xs1SeDkvP8"}
+{
+  "wallet": "4RkqDaP8jMjpSPQrr3Y8ssZojAFoEh5MV4Xs1SeDkvP8",
+  "project": "aurelia-tides-of-dawn",
+  "entry": "game/index.html"
+}
