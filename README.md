@@ -17,3 +17,6 @@ Controls: WASD/arrows move, Shift sprint, E talk, F hop on/off the vale-cart, En
 - `main.ts` + `vendor/makefun-game.ts` — make.fun dossier hand-in (kit starter)
 
 ![Tidewater Vale](screenshots/2-play.png)
+
+## Chapter Two & extras
+After the lighthouse ending, Chapter Two begins: light the Starfall star-chart, gather 3 stardust shards, mend the Galeheart windmill sails, and return to Saltspire for a fireworks celebration. Gloom sprites roam the vale — swing with Space/J to disperse them. Collect 6 Vale Codex specimens, unlock achievements, and press Tab for the codex panel. Ambient fireflies, petals, cloud shadows and water sparkle drift across the world.
